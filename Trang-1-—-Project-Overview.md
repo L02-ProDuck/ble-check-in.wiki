@@ -1,27 +1,27 @@
 # Định hướng dự án (Project Direction)
 ## Vấn đề cần giải quyết
 Hiện nay, các câu lạc bộ sinh viên tại trường đại học thường sử dụng Google Forms, mã QR hoặc đường dẫn để điểm danh thành viên trong các buổi sinh hoạt. Tuy nhiên, những phương pháp này chưa xác minh hiệu quả việc thành viên có thực sự hiện diện tại địa điểm tổ chức hay không, dẫn đến nguy cơ điểm danh hộ. Ngoài ra, ban tổ chức phải tổng hợp dữ liệu điểm danh và lưu lại hình ảnh minh chứng thủ công bằng Excel hoặc ảnh chụp để phục vụ báo cáo cuối kỳ, gây mất thời gian và khó theo dõi lịch sử tham gia.
----
+
 ## Người dùng mục tiêu
 Dự án hướng đến hai nhóm người dùng chính:
 * **Ban tổ chức câu lạc bộ**: Tạo và quản lý buổi điểm danh, theo dõi danh sách thành viên tham gia và tổng hợp lịch sử điểm danh.
 * **Sinh viên tham gia câu lạc bộ**: Thực hiện điểm danh nhanh chóng khi có mặt tại buổi sinh hoạt.
 Trong đó, ban tổ chức là nhóm người dùng được ưu tiên vì thường chịu trách nhiệm quản lý và tổng hợp dữ liệu điểm danh.
----
+
 ## Bối cảnh xảy ra vấn đề
 Vấn đề xuất hiện trong các buổi sinh hoạt định kỳ hằng tuần của câu lạc bộ sinh viên tại trường đại học, với quy mô dưới 30 thành viên mỗi buổi. Ban tổ chức cần ghi nhận sự tham gia của thành viên và lưu trữ dữ liệu để phục vụ công tác quản lý cũng như báo cáo hoạt động.
 Cách người dùng giải quyết vấn đề hiện tại
 Các câu lạc bộ thường sử dụng Google Forms, mã QR hoặc đường dẫn để thu thập thông tin điểm danh. Sau buổi sinh hoạt, ban tổ chức có thể phải kiểm tra, tổng hợp dữ liệu vào Excel và lưu ảnh chụp làm minh chứng. Những cách này tương đối dễ triển khai nhưng chưa đảm bảo thành viên thực sự có mặt tại địa điểm điểm danh và vẫn tạo thêm công việc quản lý thủ công.
----
+
 ## Hướng giải pháp đề xuất
 Nhóm đề xuất xây dựng ứng dụng di động điểm danh dựa trên công nghệ Bluetooth Low Energy (BLE). Khi ban tổ chức mở phiên điểm danh, thiết bị chủ sẽ phát tín hiệu BLE để ứng dụng trên điện thoại sinh viên phát hiện và ghi nhận điểm danh khi đáp ứng điều kiện khoảng cách tín hiệu được thiết lập. Mã QR được sử dụng làm phương án dự phòng khi BLE không hoạt động ổn định.
 Ứng dụng cũng hỗ trợ lưu trữ lịch sử điểm danh để ban tổ chức dễ dàng theo dõi và tổng hợp dữ liệu. Dự án tập trung vào việc cải thiện khả năng ghi nhận sự hiện diện và giảm công việc quản lý thủ công; hiệu quả thực tế của BLE trong việc hạn chế điểm danh hộ sẽ cần được kiểm chứng.
 
 # Lý do lựa chọn nền tảng di động (Mobile Product Rationale)
----
+
 ## Nhiệm vụ và bối cảnh sử dụng
 Ứng dụng được thiết kế để hỗ trợ sinh viên điểm danh và ban tổ chức quản lý việc tham gia các buổi sinh hoạt câu lạc bộ. Hoạt động điểm danh diễn ra trực tiếp tại địa điểm tổ chức, nơi sinh viên sử dụng điện thoại cá nhân để xác nhận sự hiện diện. Vì vậy, nền tảng di động phù hợp với bối cảnh sử dụng thực tế, cho phép người dùng thực hiện điểm danh ngay tại buổi sinh hoạt mà không cần sử dụng máy tính hoặc thiết bị riêng do câu lạc bộ cung cấp.
----
+
 ## Lợi ích của nền tảng di động
 Việc phát triển ứng dụng di động mang lại một số lợi ích phù hợp với nghiệp vụ điểm danh:
 * Tận dụng Bluetooth: Điện thoại có thể sử dụng Bluetooth Low Energy (BLE) để phát hiện tín hiệu từ thiết bị của ban tổ chức. Đây là khả năng quan trọng nhất giúp ứng dụng hỗ trợ điểm danh dựa trên sự hiện diện gần về mặt vật lý.
@@ -29,15 +29,15 @@ Việc phát triển ứng dụng di động mang lại một số lợi ích ph
 * Tương tác nhanh tại địa điểm: Quy trình mở ứng dụng, phát hiện tín hiệu BLE và xác nhận điểm danh có thể được thực hiện trong thời gian ngắn, phù hợp với hoạt động sinh hoạt định kỳ.
 * Hỗ trợ camera: Nếu BLE gặp sự cố hoặc không hoạt động ổn định, ứng dụng có thể sử dụng camera để quét mã QR làm phương án dự phòng.
 * Lưu trữ và đồng bộ dữ liệu: Ứng dụng có thể lưu thông tin điểm danh và đồng bộ với hệ thống khi có kết nối mạng, giúp ban tổ chức theo dõi lịch sử tham gia và tổng hợp báo cáo.
----
+
 ## Hạn chế của nền tảng di động
 Giải pháp cũng có một số hạn chế cần được xem xét. Khả năng phát hiện BLE và chất lượng tín hiệu có thể khác nhau giữa các thiết bị, đồng thời bị ảnh hưởng bởi vật cản, môi trường và khoảng cách. Vì vậy, cường độ tín hiệu BLE không thể xác định chính xác tuyệt đối vị trí của người dùng hoặc đảm bảo loại bỏ hoàn toàn hành vi điểm danh hộ.
 Ngoài ra, ứng dụng cần quyền truy cập Bluetooth và camera khi sử dụng chức năng tương ứng. Các phiên bản hệ điều hành và chính sách cấp quyền khác nhau có thể ảnh hưởng đến trải nghiệm sử dụng. Khả năng điểm danh khi không có kết nối mạng cũng phụ thuộc vào thiết kế lưu trữ cục bộ và cơ chế đồng bộ dữ liệu của ứng dụng.
----
+
 ## So sánh với các nền tảng khác
 Một trang web có thể đáp ứng các chức năng tạo phiên điểm danh, quản lý danh sách và xuất báo cáo. Tuy nhiên, việc sử dụng BLE để phát hiện thiết bị ở gần có thể phức tạp hơn trên web do sự khác biệt về hỗ trợ trình duyệt, hệ điều hành và quyền truy cập phần cứng. Một ứng dụng di động chuyên dụng phù hợp hơn với chức năng điểm danh trực tiếp bằng BLE và quét QR trên điện thoại.
 Dù vậy, web vẫn có thể là lựa chọn phù hợp cho các chức năng quản trị cần xem dữ liệu trên màn hình lớn. Trong phạm vi dự án, ứng dụng di động được ưu tiên cho quy trình điểm danh tại chỗ, còn việc xây dựng giao diện web quản trị riêng chưa phải là yêu cầu bắt buộc của phiên bản MVP.
----
+
 ## Kết luận
 Nền tảng di động được lựa chọn vì phù hợp trực tiếp với bối cảnh điểm danh tại địa điểm tổ chức và cho phép tận dụng Bluetooth cùng camera trên điện thoại cá nhân. Giá trị chính của ứng dụng không chỉ nằm ở việc chuyển quy trình điểm danh lên điện thoại, mà ở khả năng sử dụng BLE để hỗ trợ xác nhận sự hiện diện gần và giảm thao tác quản lý thủ công. Tuy nhiên, độ tin cậy của BLE và tính thuận tiện của quy trình cần được kiểm thử trong môi trường sinh hoạt câu lạc bộ thực tế.
 
