@@ -18,7 +18,7 @@ Luồng 1 và Luồng 2 diễn ra đồng thời trong buổi sinh hoạt. Sinh 
 
 **Người dùng chính:** Ban tổ chức câu lạc bộ
 
-
+*Hình 2.11.1. Luồng tạo và điều hành phiên điểm danh*
 
 **Giải thích luồng:**
 
