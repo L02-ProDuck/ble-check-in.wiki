@@ -17,7 +17,7 @@ Bluetooth-based Attendance Application
 
 ### GitHub Project
 
-[Project Board, tasks, milestones và tiến độ thực hiện.](https://github.com/L02-ProDuck/ble-check-in)
+[Project Board, tasks, milestones và tiến độ thực hiện.](https://github.com/L02-ProDuck/ble-check-in/projects)
 
 ### Research Evidence
 
