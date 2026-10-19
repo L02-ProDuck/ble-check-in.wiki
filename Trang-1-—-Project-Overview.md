@@ -10,7 +10,8 @@ Trong đó, ban tổ chức là nhóm người dùng được ưu tiên vì thư
 
 ## Bối cảnh xảy ra vấn đề
 Vấn đề xuất hiện trong các buổi sinh hoạt định kỳ hằng tuần của câu lạc bộ sinh viên tại trường đại học, với quy mô dưới 30 thành viên mỗi buổi. Ban tổ chức cần ghi nhận sự tham gia của thành viên và lưu trữ dữ liệu để phục vụ công tác quản lý cũng như báo cáo hoạt động.
-Cách người dùng giải quyết vấn đề hiện tại
+
+## Cách người dùng giải quyết vấn đề hiện tại
 Các câu lạc bộ thường sử dụng Google Forms, mã QR hoặc đường dẫn để thu thập thông tin điểm danh. Sau buổi sinh hoạt, ban tổ chức có thể phải kiểm tra, tổng hợp dữ liệu vào Excel và lưu ảnh chụp làm minh chứng. Những cách này tương đối dễ triển khai nhưng chưa đảm bảo thành viên thực sự có mặt tại địa điểm điểm danh và vẫn tạo thêm công việc quản lý thủ công.
 
 ## Hướng giải pháp đề xuất
@@ -94,10 +95,8 @@ Nhóm dự kiến kết hợp hai phương pháp kiểm chứng:
 ## Tiêu chí đánh giá và ảnh hưởng đến quyết định sản phẩm
 
 Nhóm sẽ đánh giá kết quả dựa trên mức độ sẵn sàng sử dụng ứng dụng, các trở ngại khi cài đặt và thao tác, phản hồi của ban tổ chức, cùng kết quả thử nghiệm BLE.
-
-* **Trường hợp thuận lợi:** Nếu người dùng sẵn sàng sử dụng ứng dụng và thử nghiệm cho thấy quy trình điểm danh thuận tiện, nhóm có thể tiếp tục phát triển BLE làm phương thức chính và QR làm phương án dự phòng.
-* **Trường hợp từ chối ứng dụng:** Nếu phần lớn người dùng không muốn cài đặt ứng dụng riêng dù nhận thấy lợi ích của việc quản lý điểm danh, nhóm cần xem xét lại hướng tiếp cận, chẳng hạn ưu tiên một giải pháp web hoặc tích hợp quy trình điểm danh vào công cụ hiện có.
-* **Trường hợp kỹ thuật chưa ổn định:** Nếu người dùng chấp nhận ứng dụng nhưng BLE hoạt động thiếu ổn định, nhóm cần điều chỉnh cách xác nhận điểm danh hoặc tăng vai trò của mã QR.
-
+Nếu người dùng sẵn sàng sử dụng ứng dụng và thử nghiệm cho thấy quy trình điểm danh thuận tiện, nhóm có thể tiếp tục phát triển BLE làm phương thức chính và QR làm phương án dự phòng.
+Ngược lại, nếu phần lớn người dùng không muốn cài đặt ứng dụng riêng dù nhận thấy lợi ích của việc quản lý điểm danh, nhóm cần xem xét lại hướng tiếp cận, chẳng hạn ưu tiên một giải pháp web hoặc tích hợp quy trình điểm danh vào công cụ hiện có. Nếu người dùng chấp nhận ứng dụng nhưng BLE hoạt động thiếu ổn định, nhóm cần điều chỉnh cách xác nhận điểm danh hoặc tăng vai trò của mã QR.
 Như vậy, việc kiểm chứng giả định A2 giúp nhóm đánh giá liệu ứng dụng di động riêng có thực sự phù hợp với nhu cầu của người dùng trước khi đầu tư sâu hơn vào phát triển sản phẩm.
+
 ```eof
