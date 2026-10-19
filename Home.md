@@ -10,7 +10,6 @@ Bluetooth-based Attendance Application
 
 [Project Direction, Mobile Product Rationale, Critical Assumptions, Evidence Plan, MVP Scope, User Stories và Critical User Flows.](https://www.overleaf.com/project/6ad62ea573dc03967c6176d4/share#7dc457ba9e557059c2e9c17bd4eeaa7ae089a3df2fd125bd)
 
-Liên kết tới GitHub Wiki hoặc tài liệu dự án.
 
 ### GitHub Organization
 
