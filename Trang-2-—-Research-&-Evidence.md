@@ -168,3 +168,84 @@ Do chỉ có 3 phản hồi hợp lệ, kết quả được trình bày bằng 
 
 Các quyết định cụ thể cho từng giả định được trình bày ở mục 2.7.
 
+# Các giải pháp và phương án thay thế hiện có
+
+| **Giải pháp hiện có** | **Ưu điểm** | **Nhược điểm** | **Nhu cầu đã giải quyết** | **Lỗ hổng còn tồn tại** |
+|---|---|---|---|---|
+| **1. Google Forms** | Miễn phí, cực kỳ phổ biến, không cần cài đặt ứng dụng. | Link bị chia sẻ ra ngoài tùy tiện; dễ dàng điểm danh hộ từ xa; sinh viên cần phải điền thông tin mỗi lần điểm danh, có thể gõ sai thông tin. | Thu thập form dữ liệu đầy đủ và chi tiết. | Không có xác thực hiện diện. |
+| **2. Zalo / Group chat** | Tương tác nhanh trên nhóm chat. | Bình chọn không kiểm soát được ai có mặt; trôi tin nhắn, mất tin nhắn; không có định dạng xuất báo cáo. | Thông báo và tương tác nhanh trong nội bộ. | Không có xác thực hiện diện; không tự động hóa báo cáo. |
+| **3. Điểm danh gọi tên và ký giấy truyền thống** | Xác thực chính xác người tham gia. | Tốn rất nhiều thời gian; giấy tờ dễ thất lạc; phải gõ tay lại vào máy tính; dễ nhầm lẫn khi ký sai vị trí. | Xác nhận sự hiện diện chính xác. | Không thể mở rộng quy mô; lãng phí thời gian sinh hoạt CLB. |
+| **4. Điểm danh bằng thẻ từ** | Độ chính xác cao. | Tốn thời gian xác nhận từng người; không linh hoạt, phụ thuộc vào máy quét và thẻ từ, tốn chi phí. | Xác nhận sự hiện diện chính xác. | Lãng phí thời gian sinh hoạt. |
+| **5. Điểm danh định vị GPS qua các ứng dụng tin nhắn Zalo, Messenger** | Bắt buộc thiết bị báo vị trí khi điểm danh. | Sai số GPS trong nhà lớn. | Điểm danh sự kiện ngoài trời, không gian rộng. | Kém tin cậy trong môi trường phòng học, phòng họp kín. |
+
+Từ bảng phân tích 5 giải pháp, các hình thức điểm danh hiện nay đều có sự đánh đổi giữa sự tiện lợi và sự chính xác.
+
+## Tiện lợi nhưng thiếu xác thực (Google Forms, Zalo / Group chat)
+
+- **Đặc điểm:** Rất dễ triển khai, không tốn chi phí phần cứng và người dùng không cần cài đặt ứng dụng mới.
+- **Hạn chế:** Không có cơ chế ràng buộc không gian vật lý. Dữ liệu định danh ảo (link form, poll bình chọn) dễ dàng bị gửi ra ngoài qua mạng Internet, dẫn đến tình trạng điểm danh hộ từ xa tràn lan. Đồng thời, khâu tổng hợp dữ liệu vẫn đòi hỏi phải xử lý thủ công (lọc trùng, sửa lỗi nhập MSSV sai).
+
+## Xác thực chuẩn nhưng cồng kềnh, kém linh hoạt (Ký giấy / gọi tên, thẻ từ)
+
+- **Đặc điểm:** Độ tin cậy về sự hiện diện vật lý rất cao vì kiểm soát trực tiếp tại chỗ.
+- **Hạn chế:** Gây tắc nghẽn luồng di chuyển và lãng phí thời gian sinh hoạt do phải xử lý tuần tự từng người. Điểm danh giấy tốn thêm nhiều giờ gõ lại dữ liệu lên máy tính, điểm danh thẻ từ tốn chi phí thiết bị đầu đọc chuyên dụng, hoàn toàn không phù hợp với tính cơ động của các buổi sinh hoạt CLB.
+
+## Định vị bán tự động (Chia sẻ vị trí GPS qua Zalo / Messenger)
+
+- **Đặc điểm:** Cố gắng ràng buộc vị trí địa lý của thiết bị.
+- **Hạn chế:** Sóng GPS bị suy hao mạnh bởi trần bê tông và tường nhà, dẫn đến sai số lớn, chưa kể rủi ro bị qua mặt bằng các ứng dụng giả lập vị trí (Fake GPS).
+
+## Bảng so sánh các giải pháp hiện có với phương án đề xuất “BLE Check-in”
+
+| **Tiêu chí** | **Google Form / Zalo / Messenger** | **Ký giấy / Gọi tên** | **Thẻ từ** | **GPS (Zalo, Messenger)** | **BLE Check-in (phương án đề xuất)** |
+|---|---|---|---|---|---|
+| **Xác thực hiện diện** | **Không thể:** Dễ bị gửi link điểm danh hộ từ xa. | **Rất cao:** Quan sát trực tiếp tại chỗ. | **Rất cao:** Quẹt thẻ tại đầu đọc. | **Thấp:** Sai số GPS trong nhà lớn, dễ fake GPS. | **Cao:** Sóng BLE suy hao theo khoảng cách vật lý, client phải ở gần host mới quét được. |
+| **Tốc độ và trải nghiệm người dùng** | **Chậm:** Phải gõ lại thông tin / MSSV từng lần; trôi tin nhắn. | **Rất chậm:** Mất thời gian của buổi sinh hoạt. | **Rất chậm:** Phải xếp hàng quẹt thẻ lần lượt từng người. | **Nhanh:** Thao tác chia sẻ vị trí rườm rà, chờ load tọa độ. | **Nhanh:** Quét tự động ngay khi mở ứng dụng trong phòng, không phải nhập lại thông tin cá nhân (tốc độ cụ thể sẽ được đo đạc chính xác trong thử nghiệm GĐ3). |
+| **Khả năng tự động hóa báo cáo** | **Rườm rà:** BCN phải kiểm tra thông tin file Excel thu được từ điền form hoặc tự thống kê nếu điểm danh qua Zalo. | **Rườm rà:** Phải nhập liệu lại thủ công 100% lên máy tính. | **Rườm rà:** Xuất log quẹt thẻ thô, cần phần mềm quản lý đi kèm. | **Không hỗ trợ:** Không có định dạng xuất báo cáo chuẩn. | **Nhanh:** Tự động tổng hợp và xuất file Excel chuẩn mẫu minh chứng điểm rèn luyện. |
+| **Chi phí và thiết bị yêu cầu** | **Miễn phí:** Dùng máy cá nhân. | **Thấp:** Chỉ cần giấy bút. | **Rất cao:** Tốn chi phí đầu đọc và phôi thẻ từ. | Dùng smartphone có GPS. | Tận dụng 100% smartphone sẵn có (không mua thêm phần cứng chuyên dụng). |
+| **Khả năng hoạt động phòng kín / Offline** | Cần kết nối Internet liên tục. | Không phụ thuộc mạng. | Thường kết nối dây cục bộ. | Mất sóng vệ tinh khi ở phòng kín. | Rất tốt: Sóng BLE phát xuyên môi trường kín, hỗ trợ cache offline rồi sync sau. |
+
+## Giá trị cốt lõi rút ra cho bài toán của BLE Check-in
+
+1. **Giải quyết đúng lỗ hổng cốt lõi (Core Gap):** BLE Check-in không cố gắng cạnh tranh về tính "tiện không cần cài đặt" của Google Forms, mà định vị rõ ràng vào rào cản xác thực vật lý. Tín hiệu Bluetooth broadcast từ thiết bị host trong phòng không thể bị copy gửi qua tin nhắn như link web hay mã QR chụp lại màn hình.
+
+2. **Loại bỏ chi phí phần cứng phụ trợ:** Thay vì phải đầu tư máy quẹt thẻ từ hay thiết bị beacon đắt tiền, giải pháp biến chính chiếc điện thoại của BCN thành BLE Host và điện thoại của thành viên thành Scanner.
+
+3. **Giá trị chuyển đổi kép (Dual-sided Value):**
+   - *Với thành viên:* Trải nghiệm check-in nhanh gọn, không phải gõ lại họ tên / MSSV.
+   - *Với Ban chủ nhiệm:* Giảm đáng kể công sức đối soát thủ công và hỗ trợ xuất báo cáo tổng hợp nhanh chóng sau buổi sinh hoạt.
+
+**Điểm khác biệt thực tế của sản phẩm:** Hướng đến việc tạo ra rào cản vật lý bằng BLE: Ứng dụng chỉ ghi nhận khi thiết bị nhận được gói tin BLE phát ra từ máy host trong phòng với độ suy hao sóng nằm trong ngưỡng cho phép (hạn chế việc chia sẻ liên kết hay mã QR chụp lại từ xa). Đi kèm với đó là cơ chế tự động lưu vết và hỗ trợ xuất báo cáo, giúp giảm tải tối đa khâu tổng hợp minh chứng thủ công cho Ban chủ nhiệm. Mức độ ổn định và hiệu quả thực tế của cơ chế này sẽ tiếp tục được kiểm chứng qua các đợt thử nghiệm thực tế.
+
+# Đánh giá bằng chứng và quyết định sản phẩm (Evidence Evaluation & Product Decisions)
+
+Bằng chứng hiện có gồm khảo sát với 3 phản hồi hợp lệ (mục 2.5) và phân tích các phương án hiện có (mục 2.6). Nhóm đánh giá từng giả định theo bốn mức: **Keep** (giữ), **Revise** (điều chỉnh), **Reject** (loại bỏ) và **Investigate further** (cần nghiên cứu thêm), dựa trên tiêu chí ở mục 2.4.5. Hai nguyên tắc được áp dụng: không coi ý định "sẽ dùng" là bằng chứng chấp nhận, và không bác bỏ hay khẳng định một hướng đi chỉ dựa trên 3 phiếu khảo sát.
+
+## Bảng đánh giá giả định
+
+| **Giả định** | **Bằng chứng tìm được** | **Hạn chế** | **Quyết định** | **Thay đổi trong dự án** |
+|---|---|---|---|---|
+| **A1** – Ban tổ chức gặp khó khăn khi tổng hợp dữ liệu và minh chứng | Không có dữ liệu trực tiếp từ ban tổ chức. Gián tiếp: 1 thành viên đề xuất "tự động tổng hợp và xuất báo cáo"; 1 thành viên từng phải gửi ảnh/minh chứng khi không điểm danh được. | Ý kiến gián tiếp từ thành viên, không phải người trực tiếp làm báo cáo. | **Investigate further** | Phỏng vấn ban tổ chức (GĐ2) là ưu tiên số một. US06 và US07 giữ nguyên nhưng chưa được coi là đã kiểm chứng; US07 vẫn ở mức "nếu thời gian cho phép". |
+| **A2** – Người dùng sẵn sàng cài và dùng ứng dụng riêng (giả định ưu tiên) | 2/3 "sẽ dùng nếu đáp ứng điều kiện"; 1/3 không thể dùng do thiết bị. 2/3 coi "được CLB yêu cầu" là yếu tố quyết định. 1/3 muốn không phải cài thêm ứng dụng. Không ai sẵn sàng dùng vô điều kiện. | Chỉ là ý định trong tương lai; n = 3; chưa có ý kiến của ban tổ chức, người có khả năng là người quyết định. | **Investigate further** (nghiêng về Revise) | Viết lại A2 tập trung vào người quyết định: "Ban tổ chức sẵn sàng yêu cầu thành viên dùng ứng dụng, và thành viên làm theo khi được yêu cầu." Bổ sung câu hỏi về cách CLB chọn công cụ vào phỏng vấn GĐ2. |
+| **A3** – BLE phát hiện đủ ổn định trong phòng sinh hoạt | Chưa thử nghiệm. 2/3 người dùng nêu ít nhất một băn khoăn kỹ thuật: độ chính xác khoảng cách, không quét được BLE, tương thích máy. | Băn khoăn chỉ là cảm nhận, không phải kết quả đo. | **Investigate further** | Thử nghiệm BLE (GĐ3) phải hoàn thành trước khi thiết kế giao diện. Giữ QR dự phòng như biện pháp giảm rủi ro. |
+| **A4** – BLE + QR thuận tiện hơn cách hiện tại | 2/3 chưa từng gặp khó khăn; thời gian tự ước lượng từ dưới 1 đến dưới 3 phút. Bất tiện cụ thể: nhập lại thông tin, tìm link/QR, chờ xác nhận, không biết đã thành công chưa. | Thời gian là ước lượng, chưa đo thực tế. | **Revise** | Diễn đạt lại giá trị phía thành viên: không phải nhập lại thông tin và nhận xác nhận rõ ràng (US03, US05), thay vì "nhanh hơn nhiều". Bỏ con số "3–5 giây" ở mục 2.6 cho đến khi đo được ở GĐ3. |
+| **A5** – Lịch sử tập trung giúp ban tổ chức quản lý và báo cáo | Không có dữ liệu từ ban tổ chức. 1 thành viên muốn xem lại lịch sử điểm danh của bản thân; 1 thành viên đề xuất cơ chế kiểm tra và chỉnh sửa khi ghi nhận sai. | Mỗi nhu cầu chỉ có 1 ý kiến; chưa rõ ban tổ chức cần gì. | **Investigate further** | Ghi "thành viên xem lịch sử của mình" vào backlog chờ kiểm chứng, chưa đưa vào MVP chỉ dựa trên 1 ý kiến. |
+| **Điểm danh hộ** – vấn đề cốt lõi ở mục 2.1 (đề xuất bổ sung thành A6 ở mục 2.3) | 1 người gặp một lần, 1 người chưa từng, 1 người không chắc. Không ai nêu điểm danh hộ là điều cần cải thiện. | Câu hỏi nhạy cảm, có thể hiểu hai nghĩa; thành viên có thể không biết khi người khác điểm danh hộ. | **Investigate further** | Ở mục 2.6 và 2.8, trình bày "hạn chế điểm danh hộ" là giá trị kỳ vọng cần kiểm chứng. Nếu phỏng vấn ban tổ chức cũng cho thấy hiếm xảy ra, nhóm sẽ điều chỉnh đề xuất giá trị sang giảm công tổng hợp và xác nhận rõ ràng. |
+| **Xử lý người không dùng được ứng dụng** (nhánh lỗi của Luồng 2, mục 2.11.2) | 1/3 không thể dùng ứng dụng do thiết bị. Luồng 2 hiện kết thúc ở bước "liên hệ BTC", nhưng ban tổ chức chưa có cách ghi nhận cho người đó. 1 thành viên đề xuất cơ chế chỉnh sửa khi ghi nhận sai. | n = 3; cần xác nhận cách ban tổ chức đang xử lý ở GĐ2. | **Revise** | Bổ sung vào MVP chức năng nhỏ: ban tổ chức ghi nhận thủ công một thành viên vào phiên đang mở, có đánh dấu "thủ công" trong báo cáo (US08). Cập nhật tương ứng các mục 2.9, 2.10 và 2.11. |
+| **QR dự phòng** (hướng giải pháp ở mục 2.1) | 1 người coi "có dự phòng khi Bluetooth không hoạt động" là yếu tố quyết định; người dùng lo điện thoại không quét được BLE; 1/3 có hạn chế về thiết bị. | Chưa kiểm tra QR có làm giảm khả năng hạn chế điểm danh hộ hay không. | **Keep** | Giữ nguyên US04 và luồng chuyển sang QR trong Luồng 2. |
+| **Bối cảnh sử dụng** (mục 2.1: sinh hoạt định kỳ trong phòng, dưới 30 người) | 2/3 tham gia hoạt động ngoại khóa/sự kiện hoặc tình nguyện; 1/3 họp định kỳ; mỗi người dự 1–5 buổi trong học kỳ. | n = 3; không rõ quy mô và địa điểm các hoạt động đó. | **Keep** (ghi rõ phạm vi) | MVP vẫn tập trung vào buổi sinh hoạt trong phòng, quy mô nhỏ, vì đây là bối cảnh BLE khả thi nhất. Sự kiện ngoài trời hoặc đông người được ghi là ngoài phạm vi MVP. |
+
+## Những gì đã thay đổi trong dự án
+
+- **Đối tượng nghiên cứu tiếp theo:** ưu tiên ban tổ chức, bằng phỏng vấn thay vì khảo sát (GĐ2, mục 2.4.4).
+- **Giả định A2** được viết lại để tập trung vào ban tổ chức, người có khả năng quyết định việc áp dụng ứng dụng.
+- **Giá trị phía thành viên** được diễn đạt lại là "không nhập lại thông tin và biết chắc kết quả" thay vì "nhanh hơn".
+- **MVP bổ sung US08:** ban tổ chức ghi nhận thủ công cho thành viên không dùng được ứng dụng.
+- **Các khẳng định chưa kiểm chứng** ở mục 2.6 và 2.8 (ví dụ "đảm bảo người điểm danh có mặt", "3–5 giây") được chuyển thành giả định cần kiểm chứng.
+- **Quyền riêng tư:** ứng dụng giải thích rõ lý do xin quyền Bluetooth/vị trí và trên Android 12 trở lên khai báo quyền quét không dùng cho định vị (mục 2.5.8).
+
+## Những gì chưa thay đổi và lý do
+
+Nhóm giữ hướng điểm danh bằng BLE với QR dự phòng cho giai đoạn tiếp theo. Lý do không phải vì bằng chứng đã ủng hộ hướng này, mà vì bằng chứng hiện có chưa đủ để bác bỏ: chưa có dữ liệu từ ban tổ chức và chưa thử nghiệm BLE. Kết luận giữ nguyên hay loại bỏ chỉ dựa trên 3 phiếu khảo sát đều là diễn giải quá mức.
+
+**Điều kiện để xem lại hướng đi:** nếu kết quả phỏng vấn (GĐ2) hoặc thử nghiệm BLE (GĐ3) rơi vào cột "Thách thức giả định" ở mục 2.4.5, nhóm sẽ áp dụng các phương án ở mục 2.3.4: tăng vai trò của QR, hoặc chuyển sang giải pháp web / tích hợp vào công cụ sẵn có.
