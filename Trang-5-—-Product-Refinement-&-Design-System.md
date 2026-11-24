@@ -1,4 +1,4 @@
-# Trang 5 — Product Refinement & Design System
+# Product Refinement & Design System
 
 ---
 
