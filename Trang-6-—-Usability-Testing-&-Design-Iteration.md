@@ -1,6 +1,4 @@
-# Trang 6 — Usability Testing & Design Iteration
-
-Tài liệu này tổng hợp các buổi kiểm thử tính khả dụng (Usability Testing) trên mẫu thử Figma của Assignment 2 và các chỉnh sửa nhóm đã thực hiện dựa trên kết quả quan sát.
+# Usability Testing & Design Iteration
 
 ---
 
