@@ -12,8 +12,6 @@ Trong quá trình thực hiện Assignment 2, nhóm `L02-ProDuck` có sử dụn
 | **Figma Make / AI trên Figma & Behance** | Hỗ trợ gợi ý bố cục và sinh một số thành phần minh họa giao diện ban đầu trong quá trình lên bản thiết kế Figma và dàn slide Behance. | Nhóm tự chốt bố cục 84 màn hình, sửa lại toàn bộ chữ tiếng Việt theo ngữ cảnh CLB sinh viên thực tế (`Workshop UI/UX thực chiến`, phòng `B.302`), tự nối luồng prototype và biên tập case study Behance. |
 | **Antigravity + Figma MCP** | Hỗ trợ áp dụng trực tiếp 3 bản sửa `U1`, `U2`, `U3`, điền kết quả kiểm thử, gắn mã HEX lên swatch và dọn các trang template thừa trên Figma; chuẩn hóa 3 phiếu kiểm thử và rà soát đối chiếu tài liệu Wiki. | Nhóm trực tiếp tuyển và điều phối **3 người dùng thật ngoài nhóm (`P1–P3`)** (không dùng AI giả lập người test), cung cấp toàn bộ dữ liệu thực tế từ 3 phiếu, tự kiểm tra lại ảnh chụp từng màn hình Figma sau khi sửa và quyết định phạm vi đưa vào bài nộp. |
 
-Tất cả thành viên trong nhóm đã rà soát lại các nội dung do AI hỗ trợ và nắm rõ lý do đằng sau thiết kế để có thể trình bày, giải thích trực tiếp.
-
 ---
 
 ## 2. Kiểm tra đồng bộ giữa các sản phẩm bàn giao Assignment 2
