@@ -1,4 +1,4 @@
-# Trang 7 — AI Usage Disclosure & AS2 Verification
+# AI Usage Disclosure & AS2 Verification
 
 ---
 
