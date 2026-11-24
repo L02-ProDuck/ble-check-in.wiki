@@ -1,7 +1,5 @@
 # Trang 5 — Product Refinement & Design System
 
-Tài liệu này tổng hợp những phần nhóm điều chỉnh so với Assignment 1, cách ánh xạ MVP sang bản thiết kế Figma, các trạng thái tương tác và Design System dùng cho Assignment 2.
-
 ---
 
 ## 1. Rà soát sản phẩm và các thay đổi từ Assignment 1
